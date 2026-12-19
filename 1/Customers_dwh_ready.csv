@@ -1,0 +1,22 @@
+CustomerID,CustomerName,City,Gender
+C000,Unknown Customer,Unknown,Unknown
+C001,Ahmad,Amman,Male
+C002,Sara,Irbid,Female
+C003,Omar,Zarqa,Male
+C004,Lina,Amman,Female
+C005,Khaled,Salt,Male
+C006,Noor,Unknown,Female
+C007,Yousef,Amman,Male
+C008,Rania,Zarqa,Female
+C009,Hasan,Salt,Male
+C010,Dana,Salt,Female
+C011,Tariq,Zarqa,Male
+C012,Maya,Salt,Female
+C013,Zaid,Amman,Male
+C014,Huda,Aqaba,Female
+C015,Faris,Irbid,Male
+C016,Lama,Zarqa,Female
+C017,Sami,Amman,Male
+C018,Rima,Aqaba,Female
+C019,Ali,Irbid,Male
+C020,Salma,Salt,Female
